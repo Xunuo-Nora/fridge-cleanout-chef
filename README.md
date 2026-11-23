@@ -1,2 +1,23 @@
-# fridge-cleanout-chef
-FTEC5660 team prototype: photo-based ingredient recognition, meal planning and inventory management.
+# Fridge Cleanout Chef
+
+FTEC5660 三人协作课程原型。核心流程：拍照识别食材 → 用户确认种类与数量 → 菜谱匹配与规划 → 程序检查用量 → 用户确认实际消耗 → 更新库存。
+
+## 当前状态
+
+已初始化协作仓库与分工文档，尚未实现可运行产品。计划采用 Python、Streamlit、SQLite 和模型 API。拍照识别是必做功能；菜谱采用 AI 预生成固定数据，注明未经实做验证。先完成一顿饭的完整流程。
+
+## 分工
+
+- [A 拍照识别](docs/A_拍照识别开发说明.md)：视觉 API、食材名称归一化、识别输出。
+- [B 菜谱与餐单规划](docs/B_菜谱与餐单规划开发说明.md)：菜谱库、餐单规划、数量与限制校验。
+- [C 界面与库存管理](docs/C_界面与库存管理开发说明.md)：Streamlit 界面、共享契约、SQLite、整合。
+
+## 开始协作
+
+接受私有仓库邀请后克隆：https://github.com/Xunuo-Nora/fridge-cleanout-chef.git 。先阅读自己的分工文件中的 GitHub 操作步骤。以 main 为集成分支，每人使用功能分支并通过 Pull Request 合并，由另一位成员检查。该流程目前为团队约定，未设置强制分支保护。
+
+C 首先建立 contracts.py 和项目骨架，三人确认接口后分别开发。A/B 同时使用示例输入独立验证模型调用。业务代码目录规划见每份说明，不在当前阶段提供虚假可运行入口。依赖、启动命令与环境变量待首个可运行版本落地后更新。
+
+## 配置与资料
+
+密钥仅保存于本地环境变量或 .env，不上传仓库。当前未包含任何真实照片、学生学号、课程规划原件或其他作业。不要将它们随手添加到仓库。
